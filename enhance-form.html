@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced HTML5 Content & Forms</title>
+  <meta name="description" content="Practice project showcasing HTML5 content elements, media, tables, and accessible validated forms.">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Welcome to Enhanced HTML5 Project</h1>
+    <p>This page demonstrates lists, tables, media, and advanced HTML5 forms.</p>
+  </header>
+
+  <!-- Content Section -->
+  <main>
+    <!-- Lists -->
+    <section>
+      <h2>📋 Features List</h2>
+      <ul>
+        <li>Responsive HTML5 design</li>
+        <li>Accessible structure with semantic tags</li>
+        <li>Built-in form validation</li>
+      </ul>
+
+      <h3>Steps to Get Started</h3>
+      <ol>
+        <li>Fill out the registration form</li>
+        <li>Upload required media files</li>
+        <li>Submit and receive confirmation</li>
+      </ol>
+    </section>
+
+    <!-- Table -->
+    <section>
+      <h2>📊 Sample Price Table</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Duration</th>
+            <th>Price (USD)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web Hosting</td>
+            <td>1 Year</td>
+            <td>$99</td>
+          </tr>
+          <tr>
+            <td>Domain Registration</td>
+            <td>1 Year</td>
+            <td>$15</td>
+          </tr>
+          <tr>
+            <td>Maintenance</td>
+            <td>6 Months</td>
+            <td>$49</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Media -->
+    <section>
+      <h2>🎬 Media Section</h2>
+      <figure>
+        <img src="https://via.placeholder.com/300" alt="Sample Image" width="300">
+        <figcaption>A placeholder image.</figcaption>
+      </figure>
+
+      <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+      <video controls width="320">
+        <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+    </section>
+
+    <!-- Form -->
+    <section>
+      <h2>📝 Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required minlength="3">
+          <br><br>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required>
+          <br><br>
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required minlength="6">
+          <br><br>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+          <br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <p>Gender:</p>
+          <input type="radio" id="male" name="gender" value="male" required>
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">Other</label>
+          <br><br>
+
+          <label for="services">Choose a Service:</label>
+          <select id="services" name="services" required>
+            <option value="">--Select--</option>
+            <option value="hosting">Web Hosting</option>
+            <option value="domain">Domain Registration</option>
+            <option value="maintenance">Website Maintenance</option>
+          </select>
+          <br><br>
+
+          <p>Additional Options:</p>
+          <input type="checkbox" id="newsletter" name="newsletter">
+          <label for="newsletter">Subscribe to Newsletter</label>
+          <br>
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">Agree to Terms & Conditions</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Feedback</legend>
+          <label for="message">Your Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your feedback..."></textarea>
+        </fieldset>
+
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Enhanced HTML5 Project. All rights reserved.</p>
+  </footer>
+</body>
+</html>
